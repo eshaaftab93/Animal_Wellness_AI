@@ -1,0 +1,15 @@
+venv/
+__pycache__/
+*.pyc
+data/
+runs/
+results/
+reports/
+.env
+.streamlit/secrets.toml
+
+models/*
+!models/animal_classifier.pth
+!models/breed_classifier_finetuned.pth
+
+results/
