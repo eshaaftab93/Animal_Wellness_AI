@@ -1,6 +1,4 @@
-@'
 --extra-index-url https://download.pytorch.org/whl/cpu
-
 streamlit
 torch==2.15.0+cpu
 torchvision==0.29.2+cpu
@@ -12,4 +10,3 @@ Pillow
 scikit-learn
 matplotlib
 plotly
-'@ | Set-Content requirements.txt
